@@ -1,4 +1,4 @@
-export const WEEK_LABEL = "Semaine du 28 décembre 2026";
+export const WEEK_LABEL = "Semaine du 4 janvier 2027";
 
 export const OPPORTUNITIES = [
   {
@@ -65,7 +65,7 @@ export const OPPORTUNITIES = [
     "problem": "Les restaurateurs indépendants jonglent entre gestion des stocks, création de menus, commandes fournisseurs et rentabilité des plats — tout ça souvent sur papier ou Excel. Le gaspillage alimentaire est un problème majeur (10-15% de perte en moyenne). Il n'existe pas d'outil simple et abordable qui combine ces fonctions avec de l'intelligence prédictive.",
     "solution": "Une app qui utilise l'IA pour optimiser toute la chaîne : menus générés selon la saison et les marges, gestion prédictive des stocks pour réduire le gaspillage, commandes fournisseurs automatisées, dashboard de rentabilité par plat en temps réel. Cible : restaurateurs indépendants et petites chaînes. Pricing suggéré : 69€/mois.",
     "competitors": "Quelques outils de gestion (Zenchef, Lightspeed) mais aucun avec IA prédictive sur les stocks et menus.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 4,
@@ -241,7 +241,7 @@ export const OPPORTUNITIES = [
     "problem": "Les propriétaires bailleurs qui gèrent 2 à 20 biens en direct n'ont pas d'outil adapté. Soit ils paient une agence (7-10% des loyers), soit ils gèrent tout manuellement. Les quittances, les relances de loyer, les déclarations fiscales, la communication avec les locataires — tout est chronophage.",
     "solution": "Un outil tout-en-un pour propriétaires bailleurs : génération automatique de quittances et relances, suivi des paiements avec alerte retard, aide à la déclaration fiscale (revenus fonciers), communication locataire centralisée, gestion des travaux et incidents. Cible : propriétaires de 2 à 20 biens. Pricing suggéré : 12€/mois par bien.",
     "competitors": "Quelques acteurs (Rentila, Ublo) mais UX datée et pas d'IA.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 12,
@@ -263,7 +263,7 @@ export const OPPORTUNITIES = [
     "problem": "La santé mentale au travail est un sujet en explosion. Les entreprises sont obligées par la loi de prévenir les risques psychosociaux mais n'ont pas d'outils pratiques. Les solutions actuelles (EAP, numéros verts) ont des taux d'utilisation inférieurs à 5% car perçues comme stigmatisantes.",
     "solution": "Un chatbot IA anonyme et confidentiel accessible à tous les salariés : check-in quotidien du bien-être, détection précoce des signaux de détresse, orientation vers les ressources adaptées, dashboard anonymisé pour les RH (tendances, pas de données individuelles). Cible : DRH, entreprises de 50 à 5000 salariés. Pricing suggéré : 3€/salarié/mois.",
     "competitors": "Moka.care, Teale existent mais le marché reste très fragmenté et en forte croissance.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 13,
@@ -417,7 +417,7 @@ export const OPPORTUNITIES = [
     "problem": "La plupart des sites ont des problèmes UX qui font fuir les utilisateurs mais les fondateurs ne les voient pas. Un audit UX professionnel coûte 2000-5000€. Les outils d'analytics montrent le quoi mais pas le pourquoi.",
     "solution": "Un outil qui analyse automatiquement l'UX d'un site : screenshot de chaque page, analyse IA des patterns problématiques, score UX par page, recommandations priorisées avec maquettes de correction. Cible : fondateurs, product managers, freelances. Pricing suggéré : 39€/mois.",
     "competitors": "Hotjar et Crazy Egg montrent les données. L'analyse IA avec recommandations est le différenciateur.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 20,
@@ -747,7 +747,7 @@ export const OPPORTUNITIES = [
     "problem": "Les SCI familiales n'ont aucun outil adapté.",
     "solution": "Un outil dédié SCI : comptabilité simplifiée, suivi de rentabilité par bien. Cible : gérants de SCI. Pricing suggéré : 19€/mois par SCI.",
     "competitors": "Les logiciels comptables classiques ne gèrent pas les spécificités SCI.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 35,
@@ -835,7 +835,7 @@ export const OPPORTUNITIES = [
     "problem": "Les particuliers galèrent à trouver des artisans fiables.",
     "solution": "Une plateforme avec meilleur matching par IA. Commission : 15€ par mise en relation.",
     "competitors": "Marché concurrentiel mais la qualité du matching reste le point faible de tous.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 39,
@@ -1187,7 +1187,7 @@ export const OPPORTUNITIES = [
     "problem": "Les entreprises peinent à former leurs employés aux nouvelles technologies et compétences digitales. Les formations traditionnelles sont coûteuses, peu engageantes et mal adaptées aux besoins individuels. Avec l'évolution rapide des métiers, 40% des compétences deviennent obsolètes en 5 ans. Les RH cherchent des solutions personnalisées et scalables pour le upskilling continu de leurs équipes.",
     "solution": "Chatbot IA intégré aux outils de l'entreprise qui crée des parcours de formation personnalisés et accompagne l'apprentissage en temps réel. Cible les entreprises 100+ employés à 15-25€/employé/mois. L'IA analyse les lacunes de compétences, propose du contenu adapté au poste et niveau, répond aux questions pendant l'apprentissage et mesure la progression. Intégration Slack/Teams et analytics pour les managers RH.",
     "competitors": "Coursera for Business, LinkedIn Learning dominent mais avec approche catalogue classique. Peu d'acteurs avec IA conversationnelle vraiment personnalisée et intégrée au workflow.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 55,
@@ -1275,7 +1275,7 @@ export const OPPORTUNITIES = [
     "problem": "Les développeurs détestent écrire la documentation et elle devient rapidement obsolète. 70% des projets open source et internes manquent de docs à jour. Les équipes perdent des heures à comprendre du code legacy ou des APIs mal documentées.",
     "solution": "IA qui analyse le code en temps réel et génère automatiquement la documentation technique, les README, et les guides API. Met à jour automatiquement quand le code change. Intégration GitHub/GitLab native. Pricing par repo : 15€/mois pour les projets privés, gratuit pour l'open source. Cible les équipes tech de 5-50 personnes.",
     "competitors": "GitBook et Notion existent mais nécessitent écriture manuelle. Mintlify et Gitiles sont émergents mais focalisés sur l'API doc uniquement.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 59,
@@ -1561,7 +1561,7 @@ export const OPPORTUNITIES = [
     "problem": "Les sites web sont statiques alors que chaque visiteur a des besoins différents. La personnalisation existe mais nécessite des développeurs et coûte 50k€+. Les PME perdent 60-80% de conversions par manque d'adaptation au profil visiteur.",
     "solution": "Outil no-code qui personnalise automatiquement les sites web selon le profil visiteur (géo, device, source, comportement). Messages, CTA, offres et contenu adaptés en temps réel sans coder. Test A/B intégré, analytics détaillés. 49€/mois pour 10k visiteurs/mois. Cible les e-commerce et sites lead-gen.",
     "competitors": "Optimizely et VWO sont complexes et chers. Dynamic Yield acquis par Mastercard. Unbounce focalisé landing pages.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 72,
@@ -1583,7 +1583,7 @@ export const OPPORTUNITIES = [
     "problem": "Les développeurs perdent 30-40% de leur temps à écrire des tests unitaires répétitifs. Cette tâche est cruciale pour la qualité du code mais souvent négligée par manque de temps. Les équipes de développement peinent à maintenir une couverture de tests élevée tout en respectant les délais de livraison.",
     "solution": "Outil IA qui analyse le code source et génère automatiquement des tests unitaires complets avec assertions pertinentes. Extension IDE qui s'intègre à VSCode, IntelliJ et autres éditeurs populaires. Pricing freemium avec 50 générations/mois gratuites, puis 29€/mois par développeur pour usage illimité. Cible les équipes de développement de 5-50 personnes dans les startups et PME tech.",
     "competitors": "Quelques acteurs émergents comme Testim et Mabl se concentrent sur les tests e2e, mais peu d'outils spécialisés dans la génération de tests unitaires par IA. Marché encore largement dominé par les approches manuelles traditionnelles.",
-    "weekTrend": "stable"
+    "weekTrend": "up"
   },
   {
     "id": 73,
@@ -3431,7 +3431,7 @@ export const OPPORTUNITIES = [
     "problem": "80% des chantiers accusent des retards, impactant budgets et relations client. Les causes sont multiples : météo, retards d'approvisionnement, absences équipes. Les chefs de chantier manquent de visibilité pour anticiper et réagir rapidement aux aléas.",
     "solution": "IA qui agrège données météo, planning livraisons, disponibilités équipes pour prédire les risques de retard 15 jours à l'avance. Alertes automatiques et suggestions de réorganisation. Dashboard temps réel pour promoteurs et maîtres d'ouvrage. Cible entreprises BTP 20-200 salariés. Abonnement 399€/mois par chantier actif.",
     "competitors": "Quelques logiciels de planning existent (Projeqtor) mais sans IA prédictive pour anticiper les aléas multi-facteurs.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 157,
@@ -4355,7 +4355,7 @@ export const OPPORTUNITIES = [
     "problem": "L'investissement dans l'art est réservé aux très fortunés avec tickets d'entrée de 50K€+. La liquidité est quasi-nulle et l'expertise requise immense. Les frais d'intermédiation sont prohibitifs (20-40%). Les petits investisseurs n'ont pas accès à cette classe d'actifs pourtant décorrélée et performante historiquement.",
     "solution": "Plateforme de tokenisation permettant d'investir dans des œuvres d'art fractionnées à partir de 100€. IA d'évaluation et sélection des œuvres basée sur données historiques et tendances marché. Cible investisseurs particuliers patrimoniaux (frais 2-3% + 20% performance). Marketplace secondaire pour liquidité et authentification blockchain des tokens.",
     "competitors": "Masterworks, Arthena et quelques acteurs émergents mais marché européen encore peu mature. Réglementation complexe mais cadre légal français favorable aux tokens.",
-    "weekTrend": "up"
+    "weekTrend": "stable"
   },
   {
     "id": 199,
@@ -11050,7 +11050,7 @@ export const OPPORTUNITIES = [
     "problem": "Les éditeurs SaaS B2B passent des heures à rédiger et actualiser manuellement leurs contrats de maintenance et SLA, souvent avec des erreurs juridiques coûteuses. Les avocats spécialisés sont chers et lents pour des besoins récurrents simples. Les petites équipes n'ont pas de juriste interne et utilisent des templates génériques inadaptés. Cela génère des litiges et des pertes de temps commercial.",
     "solution": "Plateforme SaaS qui génère automatiquement des contrats de maintenance, SLA et avenants personnalisés à partir d'un questionnaire métier, avec relecture IA juridique. Cible les éditeurs SaaS de 5 à 50 salariés en B2B. Pricing freemium puis 49-199€/mois selon volume de contrats. Intègre signature électronique et suivi des échéances de renouvellement.",
     "competitors": "Quelques outils génériques de contract management (PandaDoc, Juro) existent mais ne sont pas spécialisés SaaS/SLA. Peu d'acteurs combinent génération IA spécifique et suivi de renouvellement automatique. Opportunité de niche forte sur le segment micro-SaaS/scale-up early stage.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 504,
@@ -11072,7 +11072,7 @@ export const OPPORTUNITIES = [
     "problem": "Les entreprises utilisant AWS, Azure et GCP simultanément perdent en moyenne 20-30% de leur budget cloud sur des ressources mal configurées ou des coûts cachés non détectés. Les équipes DevOps manquent de temps pour auditer manuellement chaque facture. Les outils natifs des cloud providers ne donnent qu'une vision partielle et biaisée vers leur propre plateforme.",
     "solution": "SaaS qui connecte les factures et APIs des principaux fournisseurs cloud pour détecter automatiquement anomalies, sur-provisionnement et coûts cachés via IA, avec recommandations priorisées par ROI. Cible les scale-ups et ETI avec infrastructure multi-cloud. Pricing basé sur un pourcentage des économies réalisées (10-15%) ou abonnement fixe à partir de 299€/mois. Dashboard temps réel et alertes proactives.",
     "competitors": "CloudHealth, Spot.io et Vantage existent déjà mais restent chers et complexes pour les PME/ETI. La différenciation se fait sur la simplicité d'onboarding et le pricing basé sur la performance plutôt que sur l'abonnement fixe.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 505,
@@ -11094,7 +11094,7 @@ export const OPPORTUNITIES = [
     "problem": "Les PME avec une clientèle internationale peinent à offrir un support téléphonique multilingue 24/7 sans recruter des équipes coûteuses dans chaque langue. Les solutions de call center traditionnelles sont onéreuses et peu flexibles. Les agents vocaux IA actuels manquent souvent de naturel et de compréhension contextuelle fine.",
     "solution": "Plateforme no-code permettant de créer des agents vocaux IA multilingues entraînés sur la base de connaissance de l'entreprise, déployables sur téléphone et web en quelques heures. Cible les PME e-commerce et SaaS avec clientèle internationale. Pricing à partir de 149€/mois plus coût à la minute d'appel. Intégration CRM native et reporting des conversations.",
     "competitors": "Vapi, Bland AI et Synthflow sont des pionniers mais restent orientés développeurs techniques. Opportunité sur une version no-code grand public avec focus PME non-tech et support multilingue natif poussé.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 506,
@@ -11116,7 +11116,7 @@ export const OPPORTUNITIES = [
     "problem": "Les campagnes de dépistage organisé (sein, colon, col utérin) souffrent d'un taux de participation faible en France, en partie à cause de la complexité de prise de rendez-vous et du manque de relances personnalisées. Les centres de dépistage et collectivités manquent d'outils pour cibler et relancer efficacement les populations éligibles. Cela entraîne des diagnostics tardifs évitables.",
     "solution": "Plateforme SaaS destinée aux collectivités et centres de dépistage pour automatiser l'identification des populations éligibles, l'envoi de relances personnalisées multicanal et la prise de rendez-vous en ligne. Cible les ARS, départements et centres de dépistage régionaux. Pricing en marché public ou abonnement annuel à partir de 15 000€/an selon la population couverte. Tableau de bord d'impact pour les financeurs publics.",
     "competitors": "Quelques solutions régionales existent mais restent fragmentées et peu interopérables entre régions. Opportunité de standardisation nationale avec IA de ciblage prédictif plus avancée.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 507,
@@ -11138,7 +11138,7 @@ export const OPPORTUNITIES = [
     "problem": "Les personnes âgées prenant plus de 5 médicaments quotidiens présentent un risque élevé d'effets indésirables liés aux interactions médicamenteuses et à la iatrogénie, première cause d'hospitalisation évitable chez les plus de 65 ans. Les médecins traitants et pharmaciens manquent d'outils croisant l'ensemble des prescriptions en temps réel. Les EHPAD et services de soins à domicile sont particulièrement exposés.",
     "solution": "Plateforme IA qui analyse en continu les ordonnances multiples d'un patient senior pour détecter interactions dangereuses, redondances et risques de iatrogénie, avec alertes aux médecins et pharmaciens référents. Cible les EHPAD, SSIAD et réseaux de pharmacies. Pricing SaaS à partir de 3€/patient/mois pour les établissements. Interopérable avec les logiciels métiers existants (DUI, LGPI).",
     "competitors": "Des outils d'aide à la prescription existent (VIDAL, Posos) mais peu sont spécialisés sur le suivi longitudinal multi-prescripteurs des seniors polymédiqués en établissement. Forte opportunité réglementaire avec le virage domiciliaire.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 508,
@@ -11160,7 +11160,7 @@ export const OPPORTUNITIES = [
     "problem": "Le sport sur ordonnance se développe en France pour les malades chroniques mais les médecins et patients manquent de visibilité sur les éducateurs APA et structures agréées disponibles près de chez eux. La mise en relation reste artisanale, souvent via listes papier obsolètes des collectivités. Cela limite l'adhésion aux programmes malgré les bénéfices prouvés.",
     "solution": "Marketplace mettant en relation médecins prescripteurs, patients et éducateurs en activité physique adaptée, avec matching par pathologie, localisation et disponibilité, plus suivi d'assiduité pour le prescripteur. Cible les maisons de santé pluriprofessionnelles et réseaux de soins. Commission de 15% sur les séances réservées ou abonnement structure à 99€/mois. Reporting d'impact pour les ARS et mutuelles partenaires.",
     "competitors": "Quelques réseaux locaux existent (Prescri-Forme régionaux) mais aucune plateforme nationale unifiée n'a émergé. Opportunité de consolidation avec un modèle marketplace scalable.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 509,
@@ -11182,7 +11182,7 @@ export const OPPORTUNITIES = [
     "problem": "Face à la raréfaction du foncier urbain, de plus en plus de promoteurs et collectivités envisagent de transformer d'anciens entrepôts logistiques périurbains en projets mixtes logement-activité. Les études de faisabilité actuelles sont longues, coûteuses et nécessitent plusieurs cabinets d'études spécialisés. Les porteurs de projet manquent d'outils rapides pour pré-qualifier la rentabilité avant d'engager des frais d'études lourds.",
     "solution": "Plateforme SaaS qui simule automatiquement la rentabilité de transformation d'un entrepôt en combinant données cadastrales, PLU, coûts de dépollution moyens et prix de marché locaux. Cible les promoteurs et foncières logistiques. Pricing à l'étude (990€) ou abonnement agence à 490€/mois. Génère un rapport de pré-faisabilité exportable pour convaincre les investisseurs.",
     "competitors": "Les bureaux d'études traditionnels (Artelia, Egis) dominent ce marché mais sur des cycles longs et coûteux. Opportunité de disruption sur la phase amont de pré-qualification rapide et peu coûteuse.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 510,
@@ -11204,7 +11204,7 @@ export const OPPORTUNITIES = [
     "problem": "Les commerçants indépendants et petites enseignes négocient souvent seuls leurs baux commerciaux face à des bailleurs institutionnels mieux armés juridiquement, ce qui aboutit à des conditions défavorables (indexation, charges, clauses de renouvellement). Les avocats spécialisés sont trop coûteux pour ces TPE. Cela crée un déséquilibre structurel du marché locatif commercial.",
     "solution": "Assistant IA qui analyse le projet de bail commercial soumis, identifie les clauses à risque et génère des contre-propositions argumentées juridiquement pour le locataire. Cible les commerçants indépendants et franchisés en phase d'ouverture ou renouvellement. Pricing à l'usage (79€ par analyse de bail) ou abonnement réseau de franchise. Partenariats avec fédérations de commerçants pour la distribution.",
     "competitors": "Quelques legaltechs généralistes (Captain Contrat, LegalPlace) proposent de la relecture de contrats mais sans spécialisation bail commercial ni logique de négociation active. Forte opportunité de niche défendable.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 511,
@@ -11226,7 +11226,7 @@ export const OPPORTUNITIES = [
     "problem": "Le logement intermédiaire (entre social et libre) peine à trouver son public car les candidats éligibles ne savent pas où chercher ces offres spécifiques, dispersées entre bailleurs et plateformes génériques inadaptées. Les bailleurs de logement intermédiaire manquent de visibilité ciblée et doivent gérer des dossiers d'éligibilité complexes manuellement. Cela ralentit la mise en location et génère de la vacance.",
     "solution": "Marketplace spécialisée qui centralise les offres de logement intermédiaire avec vérification automatique d'éligibilité par IA selon les plafonds de ressources. Cible les bailleurs de logement intermédiaire (Action Logement, foncières dédiées) et les candidats locataires classe moyenne. Commission de 5% sur premier loyer ou abonnement bailleur à 199€/mois. Processus de dossier digitalisé de bout en bout.",
     "competitors": "SeLoger et LeBonCoin ne filtrent pas spécifiquement ce segment réglementé. Peu d'acteurs dédiés existent malgré une demande croissante liée à la crise du logement intermédiaire urbain.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 512,
@@ -11248,7 +11248,7 @@ export const OPPORTUNITIES = [
     "problem": "Les bureaux d'études structure et petites entreprises de gros œuvre passent des heures à calculer manuellement les quantités de ferraillage et béton nécessaires à partir des plans, avec un risque d'erreur impactant directement les coûts et délais de commande. Les logiciels de BIM complets sont trop lourds et coûteux pour les petites structures. Cela crée un besoin d'outil intermédiaire rapide et accessible.",
     "solution": "Plateforme IA qui analyse automatiquement les plans de structure (DWG, PDF) pour générer les métrés de ferraillage et béton avec marge de sécurité paramétrable. Cible les bureaux d'études structure indépendants et entreprises de gros œuvre de moins de 50 salariés. Pricing à partir de 99€/mois ou à l'usage (15€/plan analysé). Export direct vers les bons de commande fournisseurs.",
     "competitors": "Les grands logiciels BIM (Revit, Tekla) couvrent cette fonction mais nécessitent une expertise et un budget élevés. Opportunité forte sur une version simplifiée et accessible pour les TPE/PME du BTP.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 513,
@@ -11270,7 +11270,7 @@ export const OPPORTUNITIES = [
     "problem": "Les artisans et PME du BTP spécialisés en rénovation énergétique passent un temps considérable à identifier les aides publiques (MaPrimeRénov, CEE, aides locales) applicables à chaque chantier, avec des dossiers administratifs complexes et changeants. Les erreurs de dossier retardent les paiements et découragent certains clients. Cela freine la dynamique de la rénovation énergétique malgré une forte demande.",
     "solution": "SaaS qui identifie automatiquement les aides cumulables pour un chantier donné selon les caractéristiques du bien et du client, pré-remplit les dossiers et suit leur statut d'instruction. Cible les artisans RGE et PME de rénovation énergétique. Pricing à partir de 59€/mois par utilisateur avec commission optionnelle sur montage de dossier. Mise à jour automatique des barèmes réglementaires.",
     "competitors": "Quelques simulateurs d'aides existent côté particuliers (France Rénov) mais peu d'outils sont dédiés aux professionnels pour le montage de dossier multi-aides. Opportunité forte compte tenu de la complexité réglementaire croissante.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 514,
@@ -11292,7 +11292,7 @@ export const OPPORTUNITIES = [
     "problem": "Les coordinateurs SPS et chefs de chantier doivent produire des plans de sécurité et d'évacuation adaptés à chaque phase de chantier, un exercice chronophage et répétitif souvent réalisé avec des outils bureautiques génériques peu adaptés. Les erreurs ou oublis dans ces documents exposent l'entreprise à des risques juridiques en cas d'accident. La réglementation évolue régulièrement, complexifiant la mise à jour.",
     "solution": "Plateforme IA qui génère automatiquement plans de sécurité et d'évacuation à partir des caractéristiques du chantier et des phases de travaux, avec mise à jour automatique selon la réglementation en vigueur. Cible les coordinateurs SPS et entreprises générales de BTP. Pricing à partir de 49€/mois par chantier actif. Export aux formats standards exigés par l'inspection du travail.",
     "competitors": "Peu d'outils spécialisés existent, le marché utilise majoritairement Word/Excel ou des logiciels de dessin génériques. Opportunité claire de digitalisation d'un processus encore largement manuel.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 515,
@@ -11314,7 +11314,7 @@ export const OPPORTUNITIES = [
     "problem": "WhatsApp Business devient un canal marketing majeur notamment pour le e-commerce et les commerces locaux, mais peu d'entreprises savent rédiger des messages conversationnels efficaces respectant les règles strictes de la plateforme. Les agences manquent d'outils dédiés pour industrialiser ce canal à grande échelle. Les taux d'ouverture élevés de WhatsApp restent sous-exploités par manque de compétences rédactionnelles adaptées.",
     "solution": "Plateforme SaaS qui génère des séquences de messages WhatsApp Business conformes aux policies Meta, personnalisées par segment client et objectif (relance panier, promo, fidélisation). Cible les e-commerçants et agences marketing gérant des comptes clients multiples. Pricing à partir de 79€/mois avec quotas de messages générés. Intégration directe avec l'API WhatsApp Business.",
     "competitors": "Des outils d'automatisation WhatsApp existent (Wati, Zoko) mais se concentrent sur l'envoi plutôt que la génération créative de contenu. Opportunité de différenciation sur la qualité rédactionnelle IA spécifique au canal.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 516,
@@ -11336,7 +11336,7 @@ export const OPPORTUNITIES = [
     "problem": "Les équipes SEO et agences passent un temps considérable à prospecter manuellement des sites pertinents pour obtenir des backlinks de qualité, avec un taux de réponse souvent très faible. Les outils actuels listent des sites mais sans scoring de pertinence contextuelle ni automatisation de la prise de contact. Cela ralentit significativement les stratégies de netlinking pourtant essentielles au référencement.",
     "solution": "SaaS qui identifie automatiquement les sites pertinents pour du guest-posting ou backlink selon la thématique et l'autorité de domaine, puis génère et envoie des emails de prospection personnalisés en masse. Cible les agences SEO et équipes marketing in-house. Pricing à partir de 129€/mois selon volume de prospects identifiés. Suivi automatique des réponses et relances.",
     "competitors": "Ahrefs et Semrush offrent des bases de données mais sans automatisation de la prospection elle-même. Pitchbox existe sur ce créneau mais reste cher et orienté grandes agences, laissant de la place pour un acteur plus accessible aux PME.",
-    "weekTrend": "new"
+    "weekTrend": "stable"
   },
   {
     "id": 517,
@@ -11358,6 +11358,336 @@ export const OPPORTUNITIES = [
     "problem": "Les porteurs de projet lançant une campagne Kickstarter ou Ulule manquent souvent de compétences en copywriting pour rédiger une page de campagne, des mises à jour et des emails de relance backers convaincants. Les agences spécialisées en crowdfunding marketing sont coûteuses (plusieurs milliers d'euros). Un mauvais storytelling est une des premières causes d'échec de campagne malgré un bon produit.",
     "solution": "Plateforme SaaS qui génère automatiquement page de campagne, calendrier de mises à jour et séquences d'emails de relance adaptés au storytelling crowdfunding, entraînée sur des campagnes à succès. Cible les créateurs indépendants et petites marques lançant des campagnes de financement participatif. Pricing one-shot à 149€ par campagne ou abonnement créateur récurrent à 39€/mois. Templates par catégorie de produit.",
     "competitors": "Peu d'outils IA sont spécifiquement dédiés au copywriting crowdfunding, le marché utilise des freelances ou des agences généralistes de contenu. Opportunité de niche claire mais marché de taille limitée.",
+    "weekTrend": "stable"
+  },
+  {
+    "id": 518,
+    "name": "Assistant IA de pré-remplissage automatique des dossiers de prêt bancaire PME",
+    "category": "tech",
+    "score": 74,
+    "scores": {
+      "demande": 19,
+      "croissance": 17,
+      "concurrence": 14,
+      "monetisation": 12,
+      "faisabilite": 12
+    },
+    "trend": "+85%",
+    "market": "€620M",
+    "type": "SaaS",
+    "mentions": 310,
+    "sources": "LinkedIn, Google Trends, forums fintech",
+    "problem": "Les PME passent des semaines à constituer des dossiers de financement bancaire, avec de nombreux documents comptables et prévisionnels à compiler manuellement. Les banques rejettent fréquemment des dossiers incomplets ou mal structurés, retardant l'accès au crédit. Les experts-comptables n'ont pas le temps de standardiser ce travail pour chaque client. Cela freine la croissance de milliers de petites entreprises chaque année.",
+    "solution": "Une plateforme SaaS qui connecte les outils comptables (Pennylane, QuickBooks) et génère automatiquement les dossiers de prêt formatés selon les exigences des banques partenaires. Cible : PME de 5 à 50 salariés et cabinets comptables. Pricing freemium puis 49€/mois par dossier actif, avec offre cabinet à 299€/mois. L'IA alerte aussi sur les incohérences avant soumission pour maximiser le taux d'acceptation.",
+    "competitors": "Quelques acteurs comme October ou Defacto couvrent le financement mais pas la préparation documentaire. Le marché est encore fragmenté entre outils comptables génériques et courtiers humains, laissant une vraie opportunité de niche technique.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 519,
+    "name": "Plateforme IA de génération automatique de rapports de conformité eIDAS 2.0",
+    "category": "tech",
+    "score": 71,
+    "scores": {
+      "demande": 17,
+      "croissance": 18,
+      "concurrence": 15,
+      "monetisation": 11,
+      "faisabilite": 10
+    },
+    "trend": "+110%",
+    "market": "€450M",
+    "type": "SaaS B2B",
+    "mentions": 280,
+    "sources": "Twitter/X, Google Trends, forums cybersécurité",
+    "problem": "L'entrée en vigueur du règlement eIDAS 2.0 impose aux entreprises européennes de nouvelles obligations d'identité numérique et de portefeuille d'identité. Les PME tech n'ont ni l'expertise juridique ni les ressources pour suivre ces évolutions réglementaires complexes. Les cabinets de conseil spécialisés sont chers et peu disponibles. Le risque de non-conformité expose à des sanctions et pertes de confiance client.",
+    "solution": "Un outil IA qui scanne l'infrastructure d'identification de l'entreprise, identifie les écarts avec eIDAS 2.0 et génère un rapport de mise en conformité priorisé. Cible : PME fintech, SaaS B2B et e-commerces de plus de 10M€ CA. Pricing à 199€/mois avec audit initial payant à 990€. Mises à jour réglementaires automatiques incluses.",
+    "competitors": "Les grands cabinets d'audit (PwC, Deloitte) traitent ce sujet pour les grands comptes à prix élevés. Aucun outil self-service dédié n'existe encore pour les PME, créant une fenêtre d'opportunité claire mais temporaire.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 520,
+    "name": "IA de détection automatique des biais de pricing SaaS par analyse concurrentielle continue",
+    "category": "tech",
+    "score": 69,
+    "scores": {
+      "demande": 16,
+      "croissance": 17,
+      "concurrence": 14,
+      "monetisation": 12,
+      "faisabilite": 10
+    },
+    "trend": "+70%",
+    "market": "€380M",
+    "type": "SaaS",
+    "mentions": 195,
+    "sources": "Reddit r/SaaS, Google Trends, Indie Hackers",
+    "problem": "Les fondateurs de SaaS fixent souvent leurs prix une fois et ne les réajustent jamais malgré l'évolution du marché et de la concurrence. Cela entraîne une perte de revenus significative ou une perte de compétitivité selon les cas. Le suivi manuel des prix concurrents est chronophage et peu fiable. Peu d'outils combinent veille concurrentielle et recommandations de pricing actionnables.",
+    "solution": "Un outil qui scrape et analyse en continu les pages de pricing des concurrents directs, détecte les changements et propose des ajustements de stratégie tarifaire basés sur l'elasticité estimée. Cible : fondateurs de SaaS B2B entre 10K et 500K€ ARR. Pricing à 79€/mois. Intègre des alertes Slack et des simulations d'impact revenu.",
+    "competitors": "ProfitWell et Price Intelligently couvrent l'optimisation de pricing mais sans veille concurrentielle automatisée en temps réel. Peu de solutions combinent les deux approches à un prix accessible aux petits SaaS.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 521,
+    "name": "Plateforme IA de coordination du parcours de soins pour patients atteints de fibromyalgie",
+    "category": "sante",
+    "score": 70,
+    "scores": {
+      "demande": 17,
+      "croissance": 16,
+      "concurrence": 15,
+      "monetisation": 11,
+      "faisabilite": 11
+    },
+    "trend": "+65%",
+    "market": "€290M",
+    "type": "SaaS santé",
+    "mentions": 160,
+    "sources": "Forums patients, Facebook groupes santé, Google Trends",
+    "problem": "Les patients fibromyalgiques consultent en moyenne 7 spécialistes différents avant un diagnostic, avec un parcours de soins fragmenté et mal coordonné. Les symptômes fluctuants compliquent le suivi médical classique. Le manque de centralisation des données entre praticiens génère des traitements redondants ou contradictoires. Cette pathologie chronique touche plus de 1.5 million de personnes en France.",
+    "solution": "Une plateforme qui centralise le dossier patient, synchronise les rendez-vous multi-spécialistes et utilise l'IA pour détecter les corrélations entre symptômes, traitements et mode de vie. Cible : patients et réseaux de soins coordonnés. Pricing B2B2C via mutuelles à 15€/mois par patient, ou abonnement direct à 9,90€/mois. Inclut un carnet de suivi partageable avec les praticiens.",
+    "competitors": "Quelques applications de suivi de symptômes existent (Flaredown, CareClinic) mais aucune ne propose de coordination active entre praticiens pour cette pathologie spécifique en France.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 522,
+    "name": "Assistant IA de détection précoce du diabète gestationnel par analyse de données connectées",
+    "category": "sante",
+    "score": 73,
+    "scores": {
+      "demande": 18,
+      "croissance": 18,
+      "concurrence": 14,
+      "monetisation": 11,
+      "faisabilite": 12
+    },
+    "trend": "+95%",
+    "market": "€340M",
+    "type": "App mobile + IA",
+    "mentions": 220,
+    "sources": "Google Trends, forums maternité, Twitter/X santé",
+    "problem": "Le diabète gestationnel touche jusqu'à 10% des grossesses et est souvent diagnostiqué tardivement via un test oral unique entre 24 et 28 semaines. Un dépistage plus précoce et continu pourrait réduire les complications materno-fœtales. Les femmes enceintes à risque manquent d'outils de suivi personnalisé entre les consultations. Les sages-femmes ont une charge de travail croissante limitant le suivi individualisé.",
+    "solution": "Une application connectée à un lecteur de glycémie et une balance qui analyse en continu les tendances et alerte précocement sur les risques de diabète gestationnel, avec recommandations nutritionnelles personnalisées. Cible : femmes enceintes à risque et maternités. Pricing B2B2C via assurance santé ou 12,90€/mois en direct. Partenariats avec sages-femmes libérales envisagés.",
+    "competitors": "Des apps de suivi de grossesse généralistes existent (Sense, Bump2Baby) mais sans spécialisation sur le dépistage prédictif du diabète gestationnel basé sur des données connectées en temps réel.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 523,
+    "name": "Plateforme IA de matching aidants familiaux-services de répit pour épuisement",
+    "category": "sante",
+    "score": 68,
+    "scores": {
+      "demande": 16,
+      "croissance": 15,
+      "concurrence": 15,
+      "monetisation": 10,
+      "faisabilite": 12
+    },
+    "trend": "+55%",
+    "market": "€210M",
+    "type": "Marketplace",
+    "mentions": 140,
+    "sources": "Forums aidants, Facebook, Google Trends",
+    "problem": "Les 11 millions d'aidants familiaux en France souffrent d'un taux d'épuisement élevé, avec un accès très limité aux solutions de répit (hébergement temporaire, relais à domicile). L'offre existe mais est dispersée entre associations, collectivités et services privés sans visibilité centralisée. Les aidants ignorent souvent leurs droits à des aides financières pour ce type de service. Le délai de recherche d'une solution de répit en urgence peut dépasser plusieurs semaines.",
+    "solution": "Une marketplace qui centralise l'offre de répit (hébergement temporaire, gardes à domicile, accueils de jour) avec matching IA selon profil de l'aidé et urgence, plus simulateur d'aides disponibles (APA, CESU). Cible : aidants familiaux et structures médico-sociales. Commission de 10% sur les réservations plus abonnement B2B pour les structures à 99€/mois.",
+    "competitors": "Des annuaires statiques existent (France Répit, plateformes départementales) mais aucun outil national avec matching intelligent et gestion des urgences en temps réel.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 524,
+    "name": "Assistant IA d'optimisation automatique du choix de dispositif fiscal Pinel+/Denormandie",
+    "category": "immobilier",
+    "score": 72,
+    "scores": {
+      "demande": 18,
+      "croissance": 16,
+      "concurrence": 14,
+      "monetisation": 12,
+      "faisabilite": 12
+    },
+    "trend": "+80%",
+    "market": "€480M",
+    "type": "SaaS B2C",
+    "mentions": 265,
+    "sources": "Google Trends, forums investissement immobilier, YouTube",
+    "problem": "Les investisseurs immobiliers particuliers se perdent dans la complexité des dispositifs fiscaux en constante évolution (Pinel+, Denormandie, LMNP) et prennent souvent des décisions sous-optimales faute de simulation personnalisée fiable. Les simulateurs existants sont génériques et ne tiennent pas compte de la situation patrimoniale globale. Les conseillers en gestion de patrimoine facturent cher pour ce service. Chaque mauvais choix fiscal peut coûter plusieurs milliers d'euros sur la durée.",
+    "solution": "Un simulateur IA qui analyse la situation fiscale et patrimoniale complète de l'utilisateur et recommande le dispositif optimal avec projection sur 15 ans, incluant la revente. Cible : investisseurs particuliers et CGP indépendants. Pricing freemium puis 29€ par simulation détaillée ou 199€/an en illimité pour les CGP. Mise à jour automatique selon les lois de finances.",
+    "competitors": "Des simulateurs généralistes existent chez les banques et Masteos, mais peu offrent une comparaison multi-dispositifs exhaustive et personnalisée à ce niveau de granularité fiscale.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 525,
+    "name": "Plateforme IA de valorisation automatique des terrains constructibles par analyse PLU",
+    "category": "immobilier",
+    "score": 70,
+    "scores": {
+      "demande": 17,
+      "croissance": 16,
+      "concurrence": 15,
+      "monetisation": 11,
+      "faisabilite": 11
+    },
+    "trend": "+60%",
+    "market": "€310M",
+    "type": "SaaS",
+    "mentions": 180,
+    "sources": "Forums promoteurs immobiliers, LinkedIn, Google Trends",
+    "problem": "L'analyse du potentiel constructible d'un terrain nécessite de croiser manuellement le PLU, les servitudes et les règles d'urbanisme locales, un travail long et sujet à erreur. Les petits promoteurs et investisseurs fonciers n'ont pas accès à des outils d'analyse automatisée réservés aux grands groupes. Chaque erreur d'interprétation réglementaire peut compromettre un projet entier. Les mairies publient des PLU complexes rarement digitalisés de façon exploitable.",
+    "solution": "Un outil qui ingère les documents PLU et données cadastrales pour générer automatiquement le potentiel constructible, la hauteur maximale et les contraintes d'un terrain donné. Cible : promoteurs immobiliers indépendants, investisseurs fonciers, géomètres. Pricing à l'usage (15€ par analyse) ou abonnement pro à 149€/mois illimité.",
+    "competitors": "Urbanease et Geofoncier proposent des analyses similaires mais restent coûteux et orientés grands comptes, laissant un espace pour une solution plus accessible aux indépendants.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 526,
+    "name": "Assistant IA de simulation de bail à construction pour propriétaires fonciers",
+    "category": "immobilier",
+    "score": 65,
+    "scores": {
+      "demande": 14,
+      "croissance": 14,
+      "concurrence": 16,
+      "monetisation": 10,
+      "faisabilite": 11
+    },
+    "trend": "+40%",
+    "market": "€150M",
+    "type": "SaaS niche",
+    "mentions": 95,
+    "sources": "Forums notaires, Google Trends, LinkedIn",
+    "problem": "Le bail à construction est un montage juridique méconnu permettant de valoriser un terrain sans le vendre, mais sa complexité fiscale et juridique dissuade de nombreux propriétaires fonciers de l'envisager. Les notaires manquent d'outils de simulation rapide pour présenter cette option à leurs clients. Ce dispositif pourrait pourtant débloquer du foncier inexploité en zone tendue. Le manque d'information grand public freine son adoption.",
+    "solution": "Un simulateur qui calcule les revenus, implications fiscales et scénarios de sortie d'un bail à construction selon le profil du propriétaire et du preneur. Cible : notaires, propriétaires fonciers, collectivités. Pricing B2B à 299€/mois pour les études notariales, version découverte gratuite pour particuliers.",
+    "competitors": "Aucun outil digital dédié identifié sur ce marché de niche, le sujet étant traité exclusivement par des notaires de façon artisanale, ce qui constitue une opportunité mais avec une demande limitée.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 527,
+    "name": "Assistant IA de génération automatique de plans de calepinage pour menuiseries extérieures",
+    "category": "btp",
+    "score": 67,
+    "scores": {
+      "demande": 15,
+      "croissance": 15,
+      "concurrence": 16,
+      "monetisation": 10,
+      "faisabilite": 11
+    },
+    "trend": "+50%",
+    "market": "€200M",
+    "type": "SaaS métier",
+    "mentions": 110,
+    "sources": "Forums artisans BTP, Facebook groupes menuisiers",
+    "problem": "Les menuisiers passent un temps considérable à réaliser manuellement les plans de calepinage pour les fenêtres, volets et portes sur mesure, avec un risque élevé d'erreur de dimension coûteux. Les logiciels de CAO existants sont complexes et chers pour les artisans indépendants. Les erreurs de calepinage génèrent des reprises de commande qui grèvent la rentabilité. La digitalisation du métier reste faible comparée à d'autres corps d'état.",
+    "solution": "Un outil simple qui génère automatiquement les plans de calepinage à partir de mesures de chantier saisies via mobile, avec export direct vers les fournisseurs de menuiserie. Cible : artisans menuisiers et poseurs indépendants. Pricing à 39€/mois avec essai gratuit 14 jours. Intégration avec les catalogues fournisseurs principaux (Lapeyre Pro, Tryba).",
+    "competitors": "Les logiciels de CAO généralistes (AutoCAD, SketchUp) sont utilisés mais trop complexes pour ce besoin spécifique et peu adoptés par les artisans solos, laissant un vrai espace pour un outil simplifié.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 528,
+    "name": "Plateforme IA de prédiction des besoins en recrutement saisonnier pour entreprises BTP",
+    "category": "btp",
+    "score": 66,
+    "scores": {
+      "demande": 15,
+      "croissance": 14,
+      "concurrence": 16,
+      "monetisation": 10,
+      "faisabilite": 11
+    },
+    "trend": "+45%",
+    "market": "€180M",
+    "type": "SaaS RH",
+    "mentions": 100,
+    "sources": "LinkedIn, forums RH BTP, Google Trends",
+    "problem": "Les entreprises du BTP peinent à anticiper leurs besoins en main-d'œuvre saisonnière, entre pics d'activité estivaux et pénurie de profils qualifiés. Les recrutements de dernière minute sont coûteux et de moindre qualité. Le manque de visibilité sur le pipeline de chantiers à venir complique la planification RH. Le secteur souffre d'un déficit chronique de profils formés et d'un turnover élevé.",
+    "solution": "Un outil qui croise le carnet de commandes de l'entreprise avec des données sectorielles pour prédire les besoins en recrutement à 3-6 mois, avec suggestions de sourcing et de formation anticipée. Cible : PME et ETI du BTP de 20 à 200 salariés. Pricing à 249€/mois avec module recrutement intégré en option.",
+    "competitors": "Les ATS généralistes (Welcome to the Jungle, Indeed) ne proposent pas de prédiction sectorielle spécifique au BTP, laissant une opportunité de différenciation forte sur ce segment.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 529,
+    "name": "Assistant IA de génération automatique de fiches de suivi SPS multi-chantiers",
+    "category": "btp",
+    "score": 64,
+    "scores": {
+      "demande": 14,
+      "croissance": 13,
+      "concurrence": 16,
+      "monetisation": 10,
+      "faisabilite": 11
+    },
+    "trend": "+35%",
+    "market": "€140M",
+    "type": "SaaS métier",
+    "mentions": 85,
+    "sources": "Forums coordinateurs SPS, LinkedIn BTP",
+    "problem": "Les coordinateurs sécurité protection de la santé (SPS) gèrent souvent plusieurs chantiers simultanément avec un reporting manuel chronophage et peu standardisé. Les documents de suivi sont dispersés entre fichiers Excel et papier, rendant les audits difficiles. Les obligations réglementaires de traçabilité s'alourdissent sans outils adaptés. Les erreurs de suivi exposent à des responsabilités juridiques importantes en cas d'accident.",
+    "solution": "Une application mobile qui génère automatiquement les fiches de suivi SPS à partir de photos et notes vocales prises sur site, avec consolidation multi-chantiers dans un dashboard centralisé. Cible : coordinateurs SPS indépendants et bureaux de contrôle. Pricing à 59€/mois par utilisateur avec module d'alertes réglementaires inclus.",
+    "competitors": "Les outils génériques de gestion de chantier (Batappli, Obat) couvrent partiellement ce besoin mais sans spécialisation sur le métier précis de coordinateur SPS.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 530,
+    "name": "Générateur IA de scripts publicitaires pour campagnes Amazon Ads optimisées conversion",
+    "category": "marketing",
+    "score": 73,
+    "scores": {
+      "demande": 19,
+      "croissance": 18,
+      "concurrence": 13,
+      "monetisation": 12,
+      "faisabilite": 11
+    },
+    "trend": "+90%",
+    "market": "€520M",
+    "type": "SaaS marketing",
+    "mentions": 300,
+    "sources": "Reddit r/FulfillmentByAmazon, Twitter/X, Google Trends",
+    "problem": "Les vendeurs Amazon doivent produire en continu de nouveaux contenus publicitaires (titres, descriptions, A+ Content) pour rester compétitifs, mais manquent de compétences en copywriting optimisé conversion spécifique à la plateforme. Les agences spécialisées Amazon sont chères et peu scalables pour les petits vendeurs. La concurrence accrue sur Amazon Ads nécessite un renouvellement créatif constant. Les erreurs de ciblage ou de message coûtent cher en budget publicitaire gaspillé.",
+    "solution": "Un outil qui génère automatiquement des variantes de titres, bullet points et scripts publicitaires optimisés pour Amazon Ads, basés sur l'analyse des best-sellers de la catégorie. Cible : vendeurs Amazon FBA et agences e-commerce. Pricing à 69€/mois avec génération illimitée, plus option A/B testing automatisé.",
+    "competitors": "Jasper et Copy.ai proposent de la génération de texte générique mais sans spécialisation profonde sur les codes et contraintes spécifiques d'Amazon Ads, créant une opportunité de niche verticale.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 531,
+    "name": "Plateforme IA de détection automatique du moment optimal de relance commerciale B2B",
+    "category": "marketing",
+    "score": 71,
+    "scores": {
+      "demande": 18,
+      "croissance": 17,
+      "concurrence": 14,
+      "monetisation": 12,
+      "faisabilite": 10
+    },
+    "trend": "+75%",
+    "market": "€410M",
+    "type": "SaaS B2B",
+    "mentions": 240,
+    "sources": "LinkedIn, Google Trends, forums growth",
+    "problem": "Les commerciaux B2B relancent souvent leurs prospects au mauvais moment, soit trop tôt créant de l'agacement, soit trop tard manquant la fenêtre de décision. Le manque de signaux comportementaux exploitables rend ces décisions intuitives et peu fiables. Les CRM classiques ne proposent pas d'intelligence prédictive sur le timing optimal. Chaque relance mal calibrée réduit les chances de conversion du pipeline commercial.",
+    "solution": "Un outil qui analyse les signaux d'engagement (ouvertures email, visites site, interactions LinkedIn) pour recommander le moment optimal de relance pour chaque prospect, intégré au CRM existant. Cible : équipes commerciales B2B de PME et scale-ups. Pricing à 45€/mois par utilisateur, intégration native avec HubSpot et Salesforce.",
+    "competitors": "Gong et Chorus se concentrent sur l'analyse des appels, tandis que des outils comme Vainu couvrent les signaux d'achat, mais peu combinent prédiction de timing actionnable directement dans le workflow commercial quotidien.",
+    "weekTrend": "new"
+  },
+  {
+    "id": 532,
+    "name": "Assistant IA de génération automatique de contenu pour campagnes de parrainage B2C",
+    "category": "marketing",
+    "score": 66,
+    "scores": {
+      "demande": 15,
+      "croissance": 15,
+      "concurrence": 16,
+      "monetisation": 10,
+      "faisabilite": 10
+    },
+    "trend": "+50%",
+    "market": "€230M",
+    "type": "SaaS marketing",
+    "mentions": 130,
+    "sources": "Google Trends, forums growth marketing",
+    "problem": "Les programmes de parrainage client sous-performent souvent faute de contenus incitatifs engageants et personnalisés pour chaque canal de diffusion. Les équipes marketing manquent de temps pour créer des variantes de messages adaptées à chaque segment de clientèle. Les templates génériques convertissent peu et sont vite obsolètes. Le parrainage reste pourtant un des canaux d'acquisition les moins chers quand il est bien exécuté.",
+    "solution": "Un outil qui génère automatiquement des messages de parrainage personnalisés (email, SMS, réseaux sociaux) selon le profil client et l'historique d'achat, avec tests A/B intégrés. Cible : e-commerces et applications B2C avec programme de fidélité. Pricing à 59€/mois avec intégration aux plateformes de référencement comme ReferralCandy.",
+    "competitors": "ReferralCandy et Mention Me gèrent la mécanique de parrainage mais sans génération de contenu IA poussée, laissant un espace pour un outil complémentaire spécialisé sur la créativité.",
     "weekTrend": "new"
   }
 ];
